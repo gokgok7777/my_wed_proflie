@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile | EPIC: The Musical</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Georgia", serif;
+            background: linear-gradient(135deg, #0f0f1e, #1a1a2e, #16213e);
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 2px solid rgba(212,165,116,0.4);
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #d4a574;
+            letter-spacing: 3px;
+            text-shadow: 0 0 15px rgba(212,165,116,0.5);
+        }
+
+        .subtitle {
+            margin-top: 15px;
+            font-style: italic;
+            color: #bfa27a;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .section {
+            background: rgba(20,20,35,0.7);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(212,165,116,0.3);
+        }
+
+        .profile-header {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #d4a574;
+            box-shadow: 0 0 25px rgba(212,165,116,0.5);
+        }
+
+        h2 {
+            color: #d4a574;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            color: #d4a574;
+            margin-bottom: 20px;
+            border-bottom: 2px solid rgba(212,165,116,0.4);
+            padding-bottom: 10px;
+        }
+
+        .item {
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #d4a574;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill {
+            padding: 15px;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(139,69,19,0.4), rgba(212,165,116,0.15));
+            border-radius: 10px;
+        }
+
+        .contact a {
+            color: #d4a574;
+            text-decoration: none;
+        }
+
+        .comment-form input,
+        .comment-form textarea {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 12px;
+            background: rgba(30,30,50,0.7);
+            border: 1px solid rgba(212,165,116,0.4);
+            color: #fff;
+            border-radius: 5px;
+        }
+
+        .comment-form button {
+            padding: 10px 25px;
+            background: linear-gradient(135deg, #8b4513, #d4a574);
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .comment {
+            margin-top: 15px;
+            padding: 15px;
+            background: rgba(20,20,35,0.6);
+            border-left: 3px solid #d4a574;
+            border-radius: 8px;
+        }
+
+        .author {
+            font-weight: bold;
+            color: #d4a574;
+        }
+
+        @media (max-width: 768px) {
+            .profile-header {
+                text-align: center;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>kulchaya Natthakarnkij</h1>
+    <p class="subtitle">"Through suffering, we are shaped."</p>
+</header>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <div class="section">
+        <div class="profile-header">
+            <img src="https://scontent.fbkk4-1.fna.fbcdn.net/v/t39.30808-6/474388727_1316047256256084_4486489912519734644_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeGhPF_cifhgQz14qM7JMQvY0oJSN-ye1evSglI37J7V61FGDKzWJC0Tc4-GuqnJur5D1ecYJXspKji8zKg5HsCZ&_nc_ohc=zIfrZuOoF4QQ7kNvwEMQdOE&_nc_oc=AdltcQBKDYQ1F7uKTYuXBVdXSoUbY-eQ09NytbhKUFNppghGBFldZrANYkTQ-toim00&_nc_zt=23&_nc_ht=scontent.fbkk4-1.fna&_nc_gid=gt3Ta-bvcWUVY6OtREuaPA&oh=00_AfnTiApOyLojirtTztnHJ0RmVFeKyhRukpxzPpzsFOSbbw&oe=694ABD62" alt="Profile Picture" class="profile-pic">
+            <div>
+                <h2>Kulchaya Natthakarnkij</h2>
+                <p>
+                    Hello! I'm Kulchaya Natthakarnkij, a passionate Minecraft enthusiast from Thailand. I specialize in creating custom Minecraft models and developing unique add-ons to enhance gameplay experiences. Currently, I'm pursuing my studies at King Mongkut's University of Technology North Bangkok. I love combining creativity with technology to bring new ideas to life in the Minecraft universe.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+        <h3>🎓 Education</h3>
+
+        <div class="item">
+            <strong>Wat Phai Lom (Phun Pracha Upatham) School</strong><br>
+            Primary School (Grades 2–6)
+        </div>
+
+        <div class="item">
+            <strong>Rachineeburana School</strong><br>
+            Grades 7–9: General Education<br>
+            Grades 10–12: Science–Mathematics Program
+        </div>
+
+        <div class="item">
+            <strong>King Mongkut's University of Technology North Bangkok</strong><br>
+            Currently studying
+        </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+        <h3>⚡ Skills</h3>
+        <div class="skills">
+            <div class="skill">Create Minecraft Models</div>
+            <div class="skill">Develop Minecraft Add-ons</div>
+        </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+        <h3>🎯 Project Experiences</h3>
+
+        <div class="item">
+            <strong>Minecraft Custom Model Creation</strong><br>
+            Designed original 3D models used in Minecraft worlds and builds.
+        </div>
+
+        <div class="item">
+            <strong>Minecraft Add-on Development</strong><br>
+            Created custom add-ons adding new items, mechanics, and gameplay features.
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section contact">
+        <h3>📧 Contact</h3>
+        <p>Email: <a href="#">s6807012660041@email.kmutnb.ac.th</a></p>
+        <p>Location: Thailand</p>
+    </div>
+
+    <!-- COMMENTS -->
+    <div class="section">
+        <h3>💬 Comments</h3>
+
+        <div class="comment-form">
+            <input type="text" id="name" placeholder="Your Name">
+            <textarea id="comment" rows="4" placeholder="Leave a comment..."></textarea>
+            <button onclick="addComment()">Submit</button>
+        </div>
+
+        <div id="comments">
+            <div class="comment">
+                <div class="author">EPIC Listener</div>
+                <div>Every journey has suffering — that’s what makes it meaningful.</div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function addComment() {
+    const name = document.getElementById("name").value;
+    const comment = document.getElementById("comment").value;
+
+    if (name === "" || comment === "") return;
+
+    const box = document.createElement("div");
+    box.className = "comment";
+    box.innerHTML = `<div class="author">${name}</div><div>${comment}</div>`;
+
+    document.getElementById("comments").prepend(box);
+
+    document.getElementById("name").value = "";
+    document.getElementById("comment").value = "";
+}
+</script>
+
+</body>
+</html>
